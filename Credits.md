@@ -1,1 +1,7 @@
 This is where I'll list all the wads that I will use for my maps and where I found them. 
+
+
+# Wad - Website
+Unreal_SkyCity1 - https://www.quaketastic.com/files/texture_wads/Unreal_SkyCity.wad
+Unreal_Castle1 - https://www.quaketastic.com/files/texture_wads/Unreal_Castle1.zip
+ubi_lightv103 - https://www.quaketastic.com/files/texture_wads/ubiLight_v103.wad
