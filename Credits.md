@@ -11,3 +11,5 @@ ubi_lightv103 - https://www.quaketastic.com/files/texture_wads/ubiLight_v103.wad
 skies - https://www.quaketastic.com/files/texture_wads/skies.wad
 
 liquids By Tom Cleghorn aka Murgatroyd - https://www.quaddicted.com/files/wads/liquids.zip
+
+Nature - https://www.quaddicted.com/files/wads/Nature.zip
