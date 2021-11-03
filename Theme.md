@@ -1,4 +1,4 @@
-This page is dedicated to the theming of the level and how I came up with it along with my reasoning for it.
+This page is dedicated to the theming of the level and how I came up with it along with my reasoning for it. I went through some WADs on Quaketastic and Quaddicted so I could find the textures that fit the theme that I came up with the most.
 
 # Overall Theme
 
