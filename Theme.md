@@ -23,3 +23,11 @@ These are questions that I found that helped me further and solidify the concept
 **The player should look out for many secret areas; given that it's a castle made by an ancient being, some may expect there to be many weapons and items that grant incredible power that will aid them on their quest. However, they may also need to watch their back since they may not be the only one there.**
 
 
+# Screenshots of Custom WAD
+Here is are the screenshots of the WAD I have created with the key textures that helped with the theming being highlighted in the second one.
+
+![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Screenshot%20(6).png)
+
+
+![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Screenshot%20(7).png)
+
