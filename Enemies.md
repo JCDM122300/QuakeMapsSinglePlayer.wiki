@@ -1,4 +1,5 @@
 This page will be dedicated to the enemies that will be present in my single player map.
+All pictures are from https://quake.fandom.com/wiki/Quake_Wikia
 # Ranged -  An enemy that stands still and shoots at the player.
 ### The Scrag
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Scrag.png)
