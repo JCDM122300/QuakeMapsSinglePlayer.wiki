@@ -4,7 +4,7 @@ All pictures are from https://quake.fandom.com/wiki/Quake_Wikia
 ### The Scrag
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Scrag.png)
 ### The Grunt
-![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Grunt_Q1.png)
+![https://quake.fandom.com/wiki/Grunt_(Q1)](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Grunt_Q1.png)
 
 # Melee - An enemy that runs up close and attacks the player with a weapon.
 ### The Knight
