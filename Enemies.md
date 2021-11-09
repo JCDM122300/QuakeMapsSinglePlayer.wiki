@@ -1,21 +1,21 @@
 This page will be dedicated to the enemies that will be present in my single player map.
-# Ranged
+# Ranged -  An enemy that stands still and shoots at the player.
 ### The Scrag
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Scrag.png)
 ### The Grunt
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Grunt_Q1.png)
 
-# Melee
+# Melee - An enemy that runs up close and attacks the player with a weapon.
 ### The Knight
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Knight.png)
 ### The Fiend 
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Fiend.png)
-# Swarmer
+# Swarmer - A small, close-range enemy with low hit points. Good in swarms.
 ### The Zombie
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Zombie.png)
 ### The RotFish
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Rotfish.png)
-# Heavy
+# Heavy -  A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack.
 ### The Vore
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Vore.png)
 ### The Death Knight
