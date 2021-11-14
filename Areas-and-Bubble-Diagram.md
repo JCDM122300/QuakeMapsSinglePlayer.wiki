@@ -15,3 +15,7 @@ This page is dedicated to the areas that I will include in my single player map
 ## A space with tight corridors. Ranged encounters are common here but bookshelves can stick out which provides cover for the player.
 # The Final Haldorm
 ## The last room with a mix of heavy and ranged enemies. After the encounter, a gate opens revealing the end portal.
+
+# Bubble Diagram
+This is the bubble diagram that I created that shows how the areas will flow in my level
+![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Screenshot%202021-11-14%20154657.png)
