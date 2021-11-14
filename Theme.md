@@ -25,9 +25,6 @@ These are questions that I found that helped me further and solidify the concept
 
 # Screenshots of Custom WAD
 Here is are the screenshots of the WAD I have created with the key textures that helped with the theming being highlighted in the second one.
-
-![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Screenshot%20(6).png)
-
-
-![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Screenshot%20(7).png)
+![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Screenshot%20(7).png)
+![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Screenshot%20(6).png)
 
