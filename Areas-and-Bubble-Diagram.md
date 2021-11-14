@@ -13,5 +13,5 @@ This page is dedicated to the areas that I will include in my single player map
 ## Rooms with one or two ranged enemy encounters with the grunts.
 # Library
 ## A space with tight corridors. Ranged encounters are common here but bookshelves can stick out which provides cover for the player.
-#The Final Haldorm
-## The last room with a mix of heavy and ranged enemies. 
+# The Final Haldorm
+## The last room with a mix of heavy and ranged enemies. After the encounter, a gate opens revealing the end portal.
