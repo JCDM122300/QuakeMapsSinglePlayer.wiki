@@ -4,5 +4,6 @@ The process for this one was very fun to come up with since I really enjoy the p
 ## Main Hall
 ![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/Screenshot%202021-12-07%20170614.png)
 A screenshot of what you see when you walk into the castle for the first time.
+## Progress Video
 Youtube Progress Link: https://youtu.be/0BlxmbNQhnc
 
