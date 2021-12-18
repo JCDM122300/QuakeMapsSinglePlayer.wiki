@@ -1,0 +1,6 @@
+# Custom WAD
+So for this map I made my own custom WAD for the textures by grabbing some textures from other WADS [(with credit for them here)](https://github.com/JCDM122300/QuakeMapsSinglePlayer/wiki/Credits). I waited to do both texturing and lighting until I made decent enough progress with my greybox just so I wouldn't have to worry about too many things at once. Now with most of the texture work done I have delved into lighting a bit more.
+![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/SPLighting.png)
+Here's an in progress look of the spawn area. I got the flames on the sides of the doors but wanted to keep the sides a bit dark. Just got to adjust the light entities' position on both sides.
+![](https://github.com/JCDM122300/QuakeMapsSinglePlayer/blob/main/Images/MainHallLighting.png)
+And here is the main hall lighting that's in progress. Since it's still early on, there isn't anything specific I was going for. As I continue I'll see if I get some ideas and adjust accordingly. Lighting is something I kinda struggle with so I don't know what exactly I want to do with it right away.  
